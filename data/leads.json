@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-25T00:38:15.622Z",
+  "updated": "2026-11-26T00:16:51.305Z",
   "sources": {
     "Fresno": "https://appdev.fresno.gov/finance/businessdirectory-v2/index.php?view=new",
     "Fresno FBN": "https://thebusinessjournal.com/public-notices/",
@@ -687,6 +687,21 @@
       "status": ""
     },
     {
+      "account_key": "471592",
+      "source": "Fresno",
+      "name": "CERVANTES HOME REPAIR",
+      "address": "112 SARAH ST",
+      "address2": "MADERA CA 93638-2643",
+      "zip": "93638",
+      "territory": "Felix",
+      "business_type": "",
+      "contact": "JUSTIN LEDESMA SR",
+      "email": "",
+      "phone": "(559)770-6958",
+      "start": "",
+      "status": ""
+    },
+    {
       "account_key": "470872",
       "source": "Fresno",
       "name": "CHAIWALE & CO.",
@@ -987,6 +1002,21 @@
       "status": ""
     },
     {
+      "account_key": "471567",
+      "source": "Fresno",
+      "name": "KINGS PROPERTY SOLUTIONS",
+      "address": "33109 ROAD 233",
+      "address2": "NORTH FORK CA 93643-9736",
+      "zip": "93643",
+      "territory": "Hesham",
+      "business_type": "",
+      "contact": "CRYSTAL FRANCIS",
+      "email": "",
+      "phone": "(559)307-3167",
+      "start": "",
+      "status": ""
+    },
+    {
       "account_key": "470668",
       "source": "Fresno",
       "name": "LAMAR MACK",
@@ -1088,6 +1118,21 @@
       "contact": "MAYRA PLASCENCIA",
       "email": "",
       "phone": "(559)907-0242",
+      "start": "",
+      "status": ""
+    },
+    {
+      "account_key": "471584",
+      "source": "Fresno",
+      "name": "MCDONALDS 814",
+      "address": "4505 E KINGS CANYON RD",
+      "address2": "FRESNO CA 93702-3708",
+      "zip": "93702",
+      "territory": "Felix",
+      "business_type": "",
+      "contact": "JOHN ABBATE",
+      "email": "",
+      "phone": "(209)261-4265",
       "start": "",
       "status": ""
     },
