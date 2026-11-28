@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T00:01:11.504Z",
+  "updated": "2026-11-28T22:29:04.972Z",
   "sources": {
     "Fresno": "https://appdev.fresno.gov/finance/businessdirectory-v2/index.php?view=new",
     "Fresno FBN": "https://thebusinessjournal.com/public-notices/",
@@ -11,6 +11,21 @@
   ],
   "month": "November 2026",
   "leads": [
+    {
+      "account_key": "Modesto:1315497",
+      "source": "Modesto",
+      "name": "PARQUE STUDIO",
+      "address": "318 NEEDHAM ST",
+      "address2": "MODESTO, CA 95354-1112",
+      "zip": "95354",
+      "territory": "Johnny",
+      "business_type": "",
+      "contact": "",
+      "email": "",
+      "phone": "",
+      "start": "2026-11-28",
+      "status": ""
+    },
     {
       "account_key": "Modesto:1315543",
       "source": "Modesto",
