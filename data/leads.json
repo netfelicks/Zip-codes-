@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T13:50:27.366Z",
+  "updated": "2026-12-03T18:13:03.054Z",
   "sources": {
     "Fresno": "https://appdev.fresno.gov/finance/businessdirectory-v2/index.php?view=new",
     "Fresno FBN": "https://thebusinessjournal.com/public-notices/",
@@ -83,6 +83,21 @@
       "contact": "WALTER S GOMEZ",
       "email": "",
       "phone": "(559)577-3986",
+      "start": "",
+      "status": ""
+    },
+    {
+      "account_key": "471639",
+      "source": "Fresno",
+      "name": "ALEX AUTO PAINTING",
+      "address": "4650 E HEDGES AVE",
+      "address2": "FRESNO CA 93703-4707",
+      "zip": "93703",
+      "territory": "Hesham",
+      "business_type": "",
+      "contact": "HAMZA SHARMOUJ",
+      "email": "",
+      "phone": "(559)481-0351",
       "start": "",
       "status": ""
     },
@@ -222,6 +237,21 @@
       "status": ""
     },
     {
+      "account_key": "471640",
+      "source": "Fresno",
+      "name": "JRT CUSTOM BUILDERS INC",
+      "address": "2126 N PLEASANT AVE",
+      "address2": "FRESNO CA 93705-4735",
+      "zip": "93705",
+      "territory": "Felix",
+      "business_type": "",
+      "contact": "JRT CUSTOM BUILDERS INC",
+      "email": "",
+      "phone": "",
+      "start": "",
+      "status": ""
+    },
+    {
       "account_key": "471619",
       "source": "Fresno",
       "name": "L & M LIMITLESS ENTERPRISES",
@@ -293,6 +323,21 @@
       "contact": "OMEGA MOTORS INC.",
       "email": "",
       "phone": "",
+      "start": "",
+      "status": ""
+    },
+    {
+      "account_key": "471642",
+      "source": "Fresno",
+      "name": "TAQUERIA LUPITAS",
+      "address": "4631 N FRESNO ST",
+      "address2": "FRESNO CA 93726-0316",
+      "zip": "93726",
+      "territory": "Hesham",
+      "business_type": "",
+      "contact": "JOSE ALFREDO CASTRO-GOMEZ",
+      "email": "",
+      "phone": "(559)825-6952",
       "start": "",
       "status": ""
     },
