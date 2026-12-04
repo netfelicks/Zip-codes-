@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T18:13:03.054Z",
+  "updated": "2026-12-04T23:13:09.123Z",
   "sources": {
     "Fresno": "https://appdev.fresno.gov/finance/businessdirectory-v2/index.php?view=new",
     "Fresno FBN": "https://thebusinessjournal.com/public-notices/",
@@ -102,6 +102,21 @@
       "status": ""
     },
     {
+      "account_key": "471655",
+      "source": "Fresno",
+      "name": "ARCTIC SPARK CONTROLS LLC",
+      "address": "1214 OAK AVE",
+      "address2": "FOWLER CA 93625-9459",
+      "zip": "93625",
+      "territory": "Felix",
+      "business_type": "",
+      "contact": "ARCTIC SPARK CONTROLS LLC",
+      "email": "",
+      "phone": "",
+      "start": "",
+      "status": ""
+    },
+    {
       "account_key": "470896",
       "source": "Fresno",
       "name": "BLACKSTONE MINI MART",
@@ -113,6 +128,21 @@
       "contact": "EBRAHIM HUSSEIN",
       "email": "",
       "phone": "(559)774-7941",
+      "start": "",
+      "status": ""
+    },
+    {
+      "account_key": "471648",
+      "source": "Fresno",
+      "name": "BLOODLINE WRESTLING CLUB",
+      "address": "2435 N FRESNO ST",
+      "address2": "FRESNO CA 93703-1830",
+      "zip": "93703",
+      "territory": "Hesham",
+      "business_type": "",
+      "contact": "EDWARD ANTHONY MURRIETTA",
+      "email": "",
+      "phone": "(559)349-5563",
       "start": "",
       "status": ""
     },
@@ -207,6 +237,21 @@
       "status": ""
     },
     {
+      "account_key": "471641",
+      "source": "Fresno",
+      "name": "EXCEL HEALTH EDUCATION INSTITUTE SCHOOL OF ALLIED HEALTH SCIENCES LLC",
+      "address": "1334 W HERNDON AVE",
+      "address2": "FRESNO CA 93711-0431",
+      "zip": "93711",
+      "territory": "Hesham",
+      "business_type": "",
+      "contact": "EXCEL HEALTH EDUCATION INSTITUTE SCHOOL OF ALLIED HEALTH SCIENCES LLC",
+      "email": "",
+      "phone": "",
+      "start": "",
+      "status": ""
+    },
+    {
       "account_key": "471571",
       "source": "Fresno",
       "name": "GODSPEED PERFORMANCE",
@@ -233,6 +278,21 @@
       "contact": "LAO POR VUE",
       "email": "",
       "phone": "(559)420-1513",
+      "start": "",
+      "status": ""
+    },
+    {
+      "account_key": "471667",
+      "source": "Fresno",
+      "name": "JOSE WELDER",
+      "address": "539 N KATE ST",
+      "address2": "MENDOTA CA 93640-2159",
+      "zip": "93640",
+      "territory": "Felix",
+      "business_type": "",
+      "contact": "JOSE MARTIN TORRES MACIEL",
+      "email": "",
+      "phone": "",
       "start": "",
       "status": ""
     },
