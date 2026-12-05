@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T23:13:09.123Z",
+  "updated": "2026-12-05T22:42:01.916Z",
   "sources": {
     "Fresno": "https://appdev.fresno.gov/finance/businessdirectory-v2/index.php?view=new",
     "Fresno FBN": "https://thebusinessjournal.com/public-notices/",
@@ -11,6 +11,21 @@
   ],
   "month": "December 2026",
   "leads": [
+    {
+      "account_key": "Modesto:1315623",
+      "source": "Modesto",
+      "name": "SUPERMERCADO ESTRELLA",
+      "address": "2205 MCHENRY AVE",
+      "address2": "MODESTO, CA 95350-3214",
+      "zip": "95350",
+      "territory": "Johnny",
+      "business_type": "",
+      "contact": "",
+      "email": "",
+      "phone": "",
+      "start": "2026-12-05",
+      "status": ""
+    },
     {
       "account_key": "Modesto:1315542",
       "source": "Modesto",
