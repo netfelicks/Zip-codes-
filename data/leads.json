@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T22:45:52.424Z",
+  "updated": "2026-12-08T04:59:41.973Z",
   "sources": {
     "Fresno": "https://appdev.fresno.gov/finance/businessdirectory-v2/index.php?view=new",
     "Fresno FBN": "https://thebusinessjournal.com/public-notices/",
@@ -113,6 +113,21 @@
       "contact": "HAMZA SHARMOUJ",
       "email": "",
       "phone": "(559)481-0351",
+      "start": "",
+      "status": ""
+    },
+    {
+      "account_key": "449782",
+      "source": "Fresno",
+      "name": "AMAZON.COM SERVICES LLC",
+      "address": "3611 S NORTHPOINTE DR",
+      "address2": "FRESNO CA 93725",
+      "zip": "93725",
+      "territory": "Felix",
+      "business_type": "",
+      "contact": "KURT LAMP",
+      "email": "",
+      "phone": "(206)266-1000",
       "start": "",
       "status": ""
     },
@@ -342,6 +357,21 @@
       "status": ""
     },
     {
+      "account_key": "471677",
+      "source": "Fresno",
+      "name": "LA TUBA TACOS",
+      "address": "2011 E LEWIS AVE",
+      "address2": "FRESNO CA 93701-1113",
+      "zip": "93701",
+      "territory": "Felix",
+      "business_type": "",
+      "contact": "ELIDA PEREZ",
+      "email": "",
+      "phone": "(559)478-3692",
+      "start": "",
+      "status": ""
+    },
+    {
       "account_key": "471576",
       "source": "Fresno",
       "name": "LITTLE FOXY BAKERY",
@@ -372,6 +402,21 @@
       "status": ""
     },
     {
+      "account_key": "471672",
+      "source": "Fresno",
+      "name": "MEDROUTE TRANSPORTATION LLC",
+      "address": "1435 FRESNO ST STE 105",
+      "address2": "FRESNO CA 93706-1637",
+      "zip": "93706",
+      "territory": "Felix",
+      "business_type": "",
+      "contact": "MEDROUTE TRANSPORTATION LLC",
+      "email": "",
+      "phone": "",
+      "start": "",
+      "status": ""
+    },
+    {
       "account_key": "471466",
       "source": "Fresno",
       "name": "MOUNTAIN VALLEY FIRE PROTECTION LLC",
@@ -383,6 +428,21 @@
       "contact": "DANIEL GONZALES",
       "email": "",
       "phone": "(559)598-2555",
+      "start": "",
+      "status": ""
+    },
+    {
+      "account_key": "471671",
+      "source": "Fresno",
+      "name": "NAMA CAFE",
+      "address": "1323 KERN ST",
+      "address2": "FRESNO CA 93706-3321",
+      "zip": "93706",
+      "territory": "Felix",
+      "business_type": "",
+      "contact": "UDONE THAO",
+      "email": "",
+      "phone": "(209)300-4222",
       "start": "",
       "status": ""
     },
