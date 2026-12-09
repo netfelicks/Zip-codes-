@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T04:59:41.973Z",
+  "updated": "2026-12-09T01:50:34.735Z",
   "sources": {
     "Fresno": "https://appdev.fresno.gov/finance/businessdirectory-v2/index.php?view=new",
     "Fresno FBN": "https://thebusinessjournal.com/public-notices/",
@@ -72,6 +72,21 @@
       "status": ""
     },
     {
+      "account_key": "471683",
+      "source": "Fresno",
+      "name": "1 STOP SHOP",
+      "address": "501 N VAN NESS AVE # 105",
+      "address2": "FRESNO CA 93728-3419",
+      "zip": "93728",
+      "territory": "Felix",
+      "business_type": "",
+      "contact": "BRIAN GUZMAN",
+      "email": "",
+      "phone": "(561)397-3878",
+      "start": "",
+      "status": ""
+    },
+    {
       "account_key": "471532",
       "source": "Fresno",
       "name": "22G INDIAN KITCHEN & GROCERY STORE",
@@ -132,6 +147,21 @@
       "status": ""
     },
     {
+      "account_key": "471686",
+      "source": "Fresno",
+      "name": "AMAZON.COM SERVICES LLC",
+      "address": "540 NORTH MARKS AVE",
+      "address2": "FRESNO CA 93706",
+      "zip": "93706",
+      "territory": "Felix",
+      "business_type": "",
+      "contact": "AMAZON.COM SERVICES LLC",
+      "email": "",
+      "phone": "(206)922-5450",
+      "start": "",
+      "status": ""
+    },
+    {
       "account_key": "471655",
       "source": "Fresno",
       "name": "ARCTIC SPARK CONTROLS LLC",
@@ -188,6 +218,21 @@
       "contact": "EDDIE ZAMORA",
       "email": "",
       "phone": "(559)304-4949",
+      "start": "",
+      "status": ""
+    },
+    {
+      "account_key": "471684",
+      "source": "Fresno",
+      "name": "CALI SENIOR LIVING INC.",
+      "address": "6682 E HOME AVE",
+      "address2": "FRESNO CA 93727-2135",
+      "zip": "93727",
+      "territory": "Hesham",
+      "business_type": "",
+      "contact": "MANDEEP SINGH",
+      "email": "",
+      "phone": "(559)720-9240",
       "start": "",
       "status": ""
     },
@@ -342,6 +387,36 @@
       "status": ""
     },
     {
+      "account_key": "471688",
+      "source": "Fresno",
+      "name": "KIM MADE IT!",
+      "address": "6530 N MITRE AVE",
+      "address2": "FRESNO CA 93722-2910",
+      "zip": "93722",
+      "territory": "Hesham",
+      "business_type": "",
+      "contact": "KIMBERLY MARIE OAKLEY",
+      "email": "",
+      "phone": "(559)716-1594",
+      "start": "",
+      "status": ""
+    },
+    {
+      "account_key": "471689",
+      "source": "Fresno",
+      "name": "KLIDOSCOPE SNACK SHOP",
+      "address": "6640 N BLACKSTONE AVE STE 103",
+      "address2": "FRESNO CA 93710-3514",
+      "zip": "93710",
+      "territory": "Hesham",
+      "business_type": "",
+      "contact": "NABIL ALJUMAI",
+      "email": "",
+      "phone": "(559)999-5199",
+      "start": "",
+      "status": ""
+    },
+    {
       "account_key": "471619",
       "source": "Fresno",
       "name": "L & M LIMITLESS ENTERPRISES",
@@ -462,6 +537,21 @@
       "status": ""
     },
     {
+      "account_key": "471690",
+      "source": "Fresno",
+      "name": "P&M AUTO",
+      "address": "1420 N HUGHES AVE",
+      "address2": "FRESNO CA 93728-1119",
+      "zip": "93728",
+      "territory": "Felix",
+      "business_type": "",
+      "contact": "M GUZMAN LUNA AND F A ALVARADO",
+      "email": "",
+      "phone": "",
+      "start": "",
+      "status": ""
+    },
+    {
       "account_key": "471642",
       "source": "Fresno",
       "name": "TAQUERIA LUPITAS",
@@ -488,6 +578,21 @@
       "contact": "TRU ERA CLOTHING AND MORE INC",
       "email": "",
       "phone": "",
+      "start": "",
+      "status": ""
+    },
+    {
+      "account_key": "471692",
+      "source": "Fresno",
+      "name": "VALLEY DRIVE MOTORS INC.",
+      "address": "149 N BLACKSTONE AVE",
+      "address2": "FRESNO CA 93701-1912",
+      "zip": "93701",
+      "territory": "Felix",
+      "business_type": "",
+      "contact": "OMAIMA KHALID ALQUTAMI",
+      "email": "",
+      "phone": "(559)500-1515",
       "start": "",
       "status": ""
     }
