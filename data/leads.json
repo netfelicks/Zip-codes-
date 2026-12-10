@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T01:50:34.735Z",
+  "updated": "2026-12-10T06:14:36.207Z",
   "sources": {
     "Fresno": "https://appdev.fresno.gov/finance/businessdirectory-v2/index.php?view=new",
     "Fresno FBN": "https://thebusinessjournal.com/public-notices/",
@@ -327,6 +327,21 @@
       "status": ""
     },
     {
+      "account_key": "471704",
+      "source": "Fresno",
+      "name": "FRESNO MIXED MARTIAL ARTS",
+      "address": "3724 E OLIVE AVE",
+      "address2": "FRESNO CA 93702-1237",
+      "zip": "93702",
+      "territory": "Felix",
+      "business_type": "",
+      "contact": "ALBERT GONZALES",
+      "email": "",
+      "phone": "(559)408-9443",
+      "start": "",
+      "status": ""
+    },
+    {
       "account_key": "471571",
       "source": "Fresno",
       "name": "GODSPEED PERFORMANCE",
@@ -548,6 +563,21 @@
       "contact": "M GUZMAN LUNA AND F A ALVARADO",
       "email": "",
       "phone": "",
+      "start": "",
+      "status": ""
+    },
+    {
+      "account_key": "471700",
+      "source": "Fresno",
+      "name": "PRIME GROUP AUTO RENTAL",
+      "address": "232 W NAPA AVE",
+      "address2": "FRESNO CA 93706-1428",
+      "zip": "93706",
+      "territory": "Felix",
+      "business_type": "",
+      "contact": "MUSHEGH SARGSYAN",
+      "email": "",
+      "phone": "(559)284-2024",
       "start": "",
       "status": ""
     },
