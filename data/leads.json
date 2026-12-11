@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T06:14:36.207Z",
+  "updated": "2026-12-11T08:02:45.869Z",
   "sources": {
     "Fresno": "https://appdev.fresno.gov/finance/businessdirectory-v2/index.php?view=new",
     "Fresno FBN": "https://thebusinessjournal.com/public-notices/",
@@ -7,10 +7,26 @@
     "Modesto": "https://bizmod.modestogov.com/Search/Index/BusinessLicense"
   },
   "warnings": [
-    "Clovis import skipped: Clovis returned HTTP 403"
+    "Clovis import skipped: Clovis returned HTTP 403",
+    "Modesto import skipped: fetch failed"
   ],
   "month": "December 2026",
   "leads": [
+    {
+      "account_key": "Fresno FBN:2202610005523",
+      "source": "Fresno FBN",
+      "name": "VALLEY SPADE LANDSCAPING",
+      "address": "5699 N. BRIARWOOD AVE",
+      "address2": "FRESNO, CA 93711",
+      "zip": "93711",
+      "territory": "Hesham",
+      "business_type": "an individual",
+      "contact": "RUBEN PAUL ADAME JR , 5699 N. BRIARWOOD AVE FRESNO, CA 93711 .",
+      "email": "",
+      "phone": "",
+      "start": "2026-12-08",
+      "status": ""
+    },
     {
       "account_key": "Modesto:1315623",
       "source": "Modesto",
@@ -54,6 +70,21 @@
       "email": "",
       "phone": "",
       "start": "2026-12-01",
+      "status": ""
+    },
+    {
+      "account_key": "Fresno FBN:2202610005300",
+      "source": "Fresno FBN",
+      "name": "RENT GRANVILLE",
+      "address": "1306 W Herndon Ave Ste 101",
+      "address2": "Fresno, CA 93711",
+      "zip": "93711",
+      "territory": "Hesham",
+      "business_type": "a corporation",
+      "contact": "Granville Realty, Inc. , 1306 W Herndon Ave, Ste 101 Fresno CA 93711.",
+      "email": "",
+      "phone": "",
+      "start": "2026-11-23",
       "status": ""
     },
     {
@@ -462,6 +493,21 @@
       "status": ""
     },
     {
+      "account_key": "471714",
+      "source": "Fresno",
+      "name": "LIFTOUT JUNK REMOVAL",
+      "address": "2221 N SONORA LN",
+      "address2": "FRESNO CA 93722-6890",
+      "zip": "93722",
+      "territory": "Hesham",
+      "business_type": "",
+      "contact": "JAGDEEP SIDHU",
+      "email": "",
+      "phone": "(916)547-8021",
+      "start": "",
+      "status": ""
+    },
+    {
       "account_key": "471576",
       "source": "Fresno",
       "name": "LITTLE FOXY BAKERY",
@@ -486,6 +532,36 @@
       "territory": "Felix",
       "business_type": "",
       "contact": "ROSARIO GAETA",
+      "email": "",
+      "phone": "",
+      "start": "",
+      "status": ""
+    },
+    {
+      "account_key": "471718",
+      "source": "Fresno",
+      "name": "MASSAGE TOUCH",
+      "address": "1754 E BULLARD AVE STE 106",
+      "address2": "FRESNO CA 93710-5865",
+      "zip": "93710",
+      "territory": "Hesham",
+      "business_type": "",
+      "contact": "JESSICA LUVIANO",
+      "email": "",
+      "phone": "(559)712-4384",
+      "start": "",
+      "status": ""
+    },
+    {
+      "account_key": "471696",
+      "source": "Fresno",
+      "name": "MCDONALD'S #19189",
+      "address": "4190 N WEST AVE",
+      "address2": "FRESNO CA 93705-2026",
+      "zip": "93705",
+      "territory": "Felix",
+      "business_type": "",
+      "contact": "MICHAEL A AGOSTINI",
       "email": "",
       "phone": "",
       "start": "",
@@ -582,6 +658,21 @@
       "status": ""
     },
     {
+      "account_key": "471711",
+      "source": "Fresno",
+      "name": "SIDHU MOOSEWALA INDIAN FAST FOOD INC",
+      "address": "1819 E DAKOTA AVE",
+      "address2": "FRESNO CA 93726-4801",
+      "zip": "93726",
+      "territory": "Hesham",
+      "business_type": "",
+      "contact": "NONAME GIVEN MANJINDER SINGH",
+      "email": "",
+      "phone": "(209)361-4248",
+      "start": "",
+      "status": ""
+    },
+    {
       "account_key": "471642",
       "source": "Fresno",
       "name": "TAQUERIA LUPITAS",
@@ -623,6 +714,21 @@
       "contact": "OMAIMA KHALID ALQUTAMI",
       "email": "",
       "phone": "(559)500-1515",
+      "start": "",
+      "status": ""
+    },
+    {
+      "account_key": "471716",
+      "source": "Fresno",
+      "name": "ZARQO",
+      "address": "9631 N 10TH ST",
+      "address2": "FRESNO CA 93720-1455",
+      "zip": "93720",
+      "territory": "Hesham",
+      "business_type": "",
+      "contact": "HASSAN SHARIFI NEZHAD",
+      "email": "",
+      "phone": "(559)832-3372",
       "start": "",
       "status": ""
     }
