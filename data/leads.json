@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T08:02:45.869Z",
+  "updated": "2026-12-12T08:11:36.020Z",
   "sources": {
     "Fresno": "https://appdev.fresno.gov/finance/businessdirectory-v2/index.php?view=new",
     "Fresno FBN": "https://thebusinessjournal.com/public-notices/",
@@ -7,8 +7,7 @@
     "Modesto": "https://bizmod.modestogov.com/Search/Index/BusinessLicense"
   },
   "warnings": [
-    "Clovis import skipped: Clovis returned HTTP 403",
-    "Modesto import skipped: fetch failed"
+    "Clovis import skipped: Clovis returned HTTP 403"
   ],
   "month": "December 2026",
   "leads": [
@@ -43,11 +42,41 @@
       "status": ""
     },
     {
+      "account_key": "Modesto:1315636",
+      "source": "Modesto",
+      "name": "SKINDRED SECRETS",
+      "address": "140 MCHENRY AVE #1D",
+      "address2": "MODESTO, CA 95354-0568",
+      "zip": "95354",
+      "territory": "Johnny",
+      "business_type": "",
+      "contact": "",
+      "email": "",
+      "phone": "",
+      "start": "2026-12-04",
+      "status": ""
+    },
+    {
       "account_key": "Modesto:1315542",
       "source": "Modesto",
       "name": "CRABS IN UR PANTS",
       "address": "914 J ST",
       "address2": "MODESTO, CA 95354-0802",
+      "zip": "95354",
+      "territory": "Johnny",
+      "business_type": "",
+      "contact": "",
+      "email": "",
+      "phone": "",
+      "start": "2026-12-01",
+      "status": ""
+    },
+    {
+      "account_key": "Modesto:1315632",
+      "source": "Modesto",
+      "name": "DIRTY DRIPS",
+      "address": "621 9TH ST",
+      "address2": "MODESTO, CA 95354-3422",
       "zip": "95354",
       "territory": "Johnny",
       "business_type": "",
@@ -129,6 +158,21 @@
       "contact": "HARDYAL SINGH",
       "email": "",
       "phone": "(916)349-5941",
+      "start": "",
+      "status": ""
+    },
+    {
+      "account_key": "471739",
+      "source": "Fresno",
+      "name": "24 HOUR CLEAN WATER",
+      "address": "108 S CHESTNUT AVE STE 102",
+      "address2": "FRESNO CA 93702-3265",
+      "zip": "93702",
+      "territory": "Felix",
+      "business_type": "",
+      "contact": "FADY TAHHAN",
+      "email": "",
+      "phone": "",
       "start": "",
       "status": ""
     },
@@ -403,6 +447,21 @@
       "status": ""
     },
     {
+      "account_key": "471720",
+      "source": "Fresno",
+      "name": "HERZOG CONSTRUCTION INC",
+      "address": "7847 N HIGHLAND AVE",
+      "address2": "CLOVIS CA 93619-8240",
+      "zip": "93619",
+      "territory": "Hesham",
+      "business_type": "",
+      "contact": "DENA HERZOG",
+      "email": "",
+      "phone": "(559)618-7993",
+      "start": "",
+      "status": ""
+    },
+    {
       "account_key": "471667",
       "source": "Fresno",
       "name": "JOSE WELDER",
@@ -613,6 +672,21 @@
       "status": ""
     },
     {
+      "account_key": "471737",
+      "source": "Fresno",
+      "name": "NORTH VALE ONE",
+      "address": "2762 N DEE ANN AVE",
+      "address2": "FRESNO CA 93727-1452",
+      "zip": "93727",
+      "territory": "Hesham",
+      "business_type": "",
+      "contact": "RACHEL GUTIERREZ",
+      "email": "",
+      "phone": "(559)960-8315",
+      "start": "",
+      "status": ""
+    },
+    {
       "account_key": "471503",
       "source": "Fresno",
       "name": "OMEGA MOTORS INC.",
@@ -714,6 +788,21 @@
       "contact": "OMAIMA KHALID ALQUTAMI",
       "email": "",
       "phone": "(559)500-1515",
+      "start": "",
+      "status": ""
+    },
+    {
+      "account_key": "471719",
+      "source": "Fresno",
+      "name": "WOOD CONNECTION INC.",
+      "address": "4701 N STAR WAY",
+      "address2": "MODESTO CA 95356-9567",
+      "zip": "95356",
+      "territory": "Johnny",
+      "business_type": "",
+      "contact": "HEMANTA AGARWALA",
+      "email": "",
+      "phone": "(916)335-0524",
       "start": "",
       "status": ""
     },
