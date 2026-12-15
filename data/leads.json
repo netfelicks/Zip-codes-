@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T06:23:48.066Z",
+  "updated": "2026-12-15T12:37:37.522Z",
   "sources": {
     "Fresno": "https://appdev.fresno.gov/finance/businessdirectory-v2/index.php?view=new",
     "Fresno FBN": "https://thebusinessjournal.com/public-notices/",
@@ -11,6 +11,21 @@
   ],
   "month": "December 2026",
   "leads": [
+    {
+      "account_key": "Modesto:1315635",
+      "source": "Modesto",
+      "name": "KANARY SEEDS LLC",
+      "address": "931 RENO AVE #L",
+      "address2": "MODESTO, CA 95351-1181",
+      "zip": "95351",
+      "territory": "Johnny",
+      "business_type": "",
+      "contact": "",
+      "email": "",
+      "phone": "",
+      "start": "2026-12-14",
+      "status": ""
+    },
     {
       "account_key": "Fresno FBN:2202610005523",
       "source": "Fresno FBN",
