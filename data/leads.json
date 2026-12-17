@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T07:41:37.152Z",
+  "updated": "2026-12-17T20:32:37.205Z",
   "sources": {
     "Fresno": "https://appdev.fresno.gov/finance/businessdirectory-v2/index.php?view=new",
     "Fresno FBN": "https://thebusinessjournal.com/public-notices/",
@@ -297,6 +297,21 @@
       "status": ""
     },
     {
+      "account_key": "471773",
+      "source": "Fresno",
+      "name": "B.G. CLEANING",
+      "address": "6757 W DOVEWOOD LN",
+      "address2": "FRESNO CA 93723-8130",
+      "zip": "93723",
+      "territory": "Felix",
+      "business_type": "",
+      "contact": "BEATRIZ GRANADOS",
+      "email": "",
+      "phone": "(209)326-8925",
+      "start": "",
+      "status": ""
+    },
+    {
       "account_key": "471754",
       "source": "Fresno",
       "name": "BEST WESTERN FRESNO INN",
@@ -548,6 +563,21 @@
       "contact": "LAO POR VUE",
       "email": "",
       "phone": "(559)420-1513",
+      "start": "",
+      "status": ""
+    },
+    {
+      "account_key": "471770",
+      "source": "Fresno",
+      "name": "HERO TRUCK LINE INC",
+      "address": "6366 N FIGARDEN DR STE 107",
+      "address2": "FRESNO CA 93722-7946",
+      "zip": "93722",
+      "territory": "Hesham",
+      "business_type": "",
+      "contact": "HERO TRUCK LINE INC",
+      "email": "",
+      "phone": "(559)930-9124",
       "start": "",
       "status": ""
     },
