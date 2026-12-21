@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T19:48:46.410Z",
+  "updated": "2026-12-21T22:59:39.170Z",
   "sources": {
     "Fresno": "https://appdev.fresno.gov/finance/businessdirectory-v2/index.php?view=new",
     "Fresno FBN": "https://thebusinessjournal.com/public-notices/",
@@ -687,6 +687,36 @@
       "status": ""
     },
     {
+      "account_key": "471833",
+      "source": "Fresno",
+      "name": "GRIM CREATIVE",
+      "address": "694 E PINEDALE AVE",
+      "address2": "FRESNO CA 93720-3012",
+      "zip": "93720",
+      "territory": "Hesham",
+      "business_type": "",
+      "contact": "NICHOLAS GRIM",
+      "email": "",
+      "phone": "",
+      "start": "",
+      "status": ""
+    },
+    {
+      "account_key": "471839",
+      "source": "Fresno",
+      "name": "HAPPY LITTLE FINDS",
+      "address": "4708 E BELGRAVIA AVE",
+      "address2": "FRESNO CA 93725-1100",
+      "zip": "93725",
+      "territory": "Felix",
+      "business_type": "",
+      "contact": "XE VANG",
+      "email": "",
+      "phone": "(559)284-7040",
+      "start": "",
+      "status": ""
+    },
+    {
       "account_key": "471770",
       "source": "Fresno",
       "name": "HERO TRUCK LINE INC",
@@ -1178,6 +1208,21 @@
       "contact": "MARCOS CRISPIN ISAIS",
       "email": "",
       "phone": "(559)728-1824",
+      "start": "",
+      "status": ""
+    },
+    {
+      "account_key": "471840",
+      "source": "Fresno",
+      "name": "TONY'S GARAGE AND COLLECTIBLES",
+      "address": "141 S MINNEWAWA AVE APT 101",
+      "address2": "FRESNO CA 93727-4115",
+      "zip": "93727",
+      "territory": "Hesham",
+      "business_type": "",
+      "contact": "TONY VANG",
+      "email": "",
+      "phone": "(559)708-6314",
       "start": "",
       "status": ""
     },
