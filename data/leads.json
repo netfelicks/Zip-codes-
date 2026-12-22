@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T22:59:39.170Z",
+  "updated": "2026-12-22T21:30:48.323Z",
   "sources": {
     "Fresno": "https://appdev.fresno.gov/finance/businessdirectory-v2/index.php?view=new",
     "Fresno FBN": "https://thebusinessjournal.com/public-notices/",
@@ -1041,6 +1041,21 @@
       "territory": "Felix",
       "business_type": "",
       "contact": "M GUZMAN LUNA AND F A ALVARADO",
+      "email": "",
+      "phone": "",
+      "start": "",
+      "status": ""
+    },
+    {
+      "account_key": "471847",
+      "source": "Fresno",
+      "name": "PENA'S PAINTING & DECORATING INC.",
+      "address": "5338 N CONTESSA AVE",
+      "address2": "FRESNO CA 93723-7613",
+      "zip": "93723",
+      "territory": "Felix",
+      "business_type": "",
+      "contact": "PENA'S PAINTING & DECORATING INC.",
       "email": "",
       "phone": "",
       "start": "",
