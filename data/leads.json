@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T21:17:56.247Z",
+  "updated": "2026-12-24T21:16:04.917Z",
   "sources": {
     "Fresno": "https://appdev.fresno.gov/finance/businessdirectory-v2/index.php?view=new",
     "Fresno FBN": "https://thebusinessjournal.com/public-notices/",
@@ -11,6 +11,36 @@
   ],
   "month": "December 2026",
   "leads": [
+    {
+      "account_key": "Modesto:1310227",
+      "source": "Modesto",
+      "name": "EL MEZCAL FOOD TRUCK",
+      "address": "710 15TH ST",
+      "address2": "MODESTO, CA 95354-2513",
+      "zip": "95354",
+      "territory": "Johnny",
+      "business_type": "",
+      "contact": "",
+      "email": "",
+      "phone": "",
+      "start": "2026-12-20",
+      "status": ""
+    },
+    {
+      "account_key": "Modesto:1315704",
+      "source": "Modesto",
+      "name": "AMERICA'S TOWING",
+      "address": "824 KIERNAN AVE",
+      "address2": "MODESTO, CA 95356-9750",
+      "zip": "95356",
+      "territory": "Johnny",
+      "business_type": "",
+      "contact": "",
+      "email": "",
+      "phone": "",
+      "start": "2026-12-15",
+      "status": ""
+    },
     {
       "account_key": "Modesto:1315635",
       "source": "Modesto",
@@ -39,21 +69,6 @@
       "email": "",
       "phone": "",
       "start": "2026-12-11",
-      "status": ""
-    },
-    {
-      "account_key": "Fresno FBN:2202610005522",
-      "source": "Fresno FBN",
-      "name": "ClearChoice Fresno  ClearChoice Dental Implant Center",
-      "address": "7600 North Palm Avenue",
-      "address2": "Suite 102, Fresno, CA 93711",
-      "zip": "93711",
-      "territory": "Hesham",
-      "business_type": "a corporation",
-      "contact": "GRACIELA SHIMIZU OLIVA, DDS DENTAL CORPORATION , 1655 THE ALAMEDA STREET, SAN JOSE, CA 95126",
-      "email": "",
-      "phone": "",
-      "start": "2026-12-08",
       "status": ""
     },
     {
@@ -99,21 +114,6 @@
       "email": "",
       "phone": "",
       "start": "2026-12-05",
-      "status": ""
-    },
-    {
-      "account_key": "Fresno FBN:2202610005460",
-      "source": "Fresno FBN",
-      "name": "Sandalwood Gardens",
-      "address": "3880 N Fruit Ave",
-      "address2": "Fresno, CA 93705",
-      "zip": "93705",
-      "territory": "Felix",
-      "business_type": "limited liability company",
-      "contact": "3880 N Fruit Ave LLC, 1600 Rosecrans Ave, Bldg 1A Ste 203 Manhattan Beach CA 90266.",
-      "email": "",
-      "phone": "",
-      "start": "2026-12-04",
       "status": ""
     },
     {
@@ -219,21 +219,6 @@
       "email": "",
       "phone": "",
       "start": "2026-12-01",
-      "status": ""
-    },
-    {
-      "account_key": "Fresno FBN:2202610005305",
-      "source": "Fresno FBN",
-      "name": "AL PAINTING, INC",
-      "address": "3163 N MONROE AVENUE",
-      "address2": "FRESNO, CA 93723",
-      "zip": "93723",
-      "territory": "Felix",
-      "business_type": "a corporation",
-      "contact": "AL PAINTING INC, 3163 N MONROE AVENUE FRESNO CA 93723.",
-      "email": "",
-      "phone": "",
-      "start": "2026-11-23",
       "status": ""
     },
     {
@@ -747,6 +732,21 @@
       "status": ""
     },
     {
+      "account_key": "471885",
+      "source": "Fresno",
+      "name": "HANDLE IT HOME SERVICES",
+      "address": "1154 W TENAYA WAY",
+      "address2": "FRESNO CA 93711-2045",
+      "zip": "93711",
+      "territory": "Hesham",
+      "business_type": "",
+      "contact": "KEITH LEWIS BLACK JR",
+      "email": "",
+      "phone": "(714)317-7312",
+      "start": "",
+      "status": ""
+    },
+    {
       "account_key": "471839",
       "source": "Fresno",
       "name": "HAPPY LITTLE FINDS",
@@ -1013,6 +1013,21 @@
       "contact": "MICHAEL A AGOSTINI",
       "email": "",
       "phone": "",
+      "start": "",
+      "status": ""
+    },
+    {
+      "account_key": "471870",
+      "source": "Fresno",
+      "name": "MCDONALDS #19189",
+      "address": "4190 N WEST AVE",
+      "address2": "FRESNO CA 93705-2026",
+      "zip": "93705",
+      "territory": "Felix",
+      "business_type": "",
+      "contact": "MICHAEL A AGOSTINI",
+      "email": "",
+      "phone": "(559)217-2128",
       "start": "",
       "status": ""
     },
