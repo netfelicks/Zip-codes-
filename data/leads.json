@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T21:16:04.917Z",
+  "updated": "2026-12-25T21:17:30.979Z",
   "sources": {
     "Fresno": "https://appdev.fresno.gov/finance/businessdirectory-v2/index.php?view=new",
     "Fresno FBN": "https://thebusinessjournal.com/public-notices/",
@@ -11,6 +11,21 @@
   ],
   "month": "December 2026",
   "leads": [
+    {
+      "account_key": "Modesto:1290471",
+      "source": "Modesto",
+      "name": "HAIR BY AMBER @ SALON SALON",
+      "address": "1700 MCHENRY AVE #29",
+      "address2": "MODESTO, CA 95350-4309",
+      "zip": "95350",
+      "territory": "Johnny",
+      "business_type": "",
+      "contact": "",
+      "email": "",
+      "phone": "",
+      "start": "2026-12-25",
+      "status": ""
+    },
     {
       "account_key": "Modesto:1310227",
       "source": "Modesto",
